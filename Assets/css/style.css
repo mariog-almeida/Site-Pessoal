@@ -1,0 +1,113 @@
+/* === RESET BÁSICO === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === ESTILO GERAL === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho com nome e foto */
+h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.foto-perfil {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 5px solid #0077b6;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+.foto-perfil:hover {
+  transform: scale(1.05);
+}
+
+/* === CARDS (Contato e Sobre Mim) === */
+.card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card-header {
+  background: #0077b6;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Links da lista */
+.list-group-item-action {
+  color: #0077b6;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.list-group-item-action:hover {
+  background: #0077b6;
+  color: white;
+}
+
+/* === SEÇÕES === */
+section {
+  padding: 80px 20px;
+}
+section h2 {
+  font-size: 2.2rem;
+  color: #0077b6;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+section p, section li {
+  font-size: 1.1rem;
+}
+
+/* Alternância de fundo para contraste */
+section.bg-light {
+  background: #e9f5fb;
+}
+
+/* Lista de habilidades */
+#habilidades ul {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+#habilidades li {
+  margin-bottom: 10px;
+  padding-left: 10px;
+  border-left: 3px solid #0077b6;
+}
+
+/* === SCROLL SUAVE (extra garantia) === */
+html {
+  scroll-behavior: smooth;
+}
+
+/* === RESPONSIVIDADE === */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  .foto-perfil {
+    width: 150px;
+    height: 150px;
+  }
+  section h2 {
+    font-size: 1.6rem;
+  }
+}
